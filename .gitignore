@@ -1,0 +1,7 @@
+*.bin
+*.img
+*.img.gz
+__pycache__/
+*.pyc
+.venv/
+venv/
